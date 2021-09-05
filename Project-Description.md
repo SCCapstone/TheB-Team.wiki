@@ -1,0 +1,1 @@
+Our project will be to calculate the costs of travel based on state, length, with, height, and miles traveled. High level features will be integration with a map api, creating a database with all the information, and possible addition of state specific forms. The target platform will be desktop.

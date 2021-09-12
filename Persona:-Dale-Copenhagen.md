@@ -2,6 +2,6 @@
 
 Dale wants to know about all the trials and tribulations that may come his way between point A and point B.
 
-**Goal:**
+**GOALS:**
 
 Have a comprehensive list of info about the route he is taking, including things like weigh stations, police escorts, and mandatory rest stops.

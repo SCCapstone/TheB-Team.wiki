@@ -1,1 +1,1 @@
-temp
+37 year old Dale loves to drive. If he could drive without stopping forever he would. He loves driving so much that he's made a career out of it. Unfortunately for Dale, the government wants to screw him out of his money by putting fees onto all aspects of his driving.

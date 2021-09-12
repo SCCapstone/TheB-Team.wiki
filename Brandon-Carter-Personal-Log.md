@@ -1,5 +1,7 @@
 **September 5th, 2021**
+
 Met for first team meeting and created wiki page.
 
 **September 12th, 2021**
+
 Had our team meeting for our personas and user stories. I added the persona for Humphrey Dumphrey.

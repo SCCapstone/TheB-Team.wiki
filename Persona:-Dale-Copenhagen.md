@@ -5,3 +5,4 @@ Dale wants to know about all the trials and tribulations that may come his way b
 **GOALS:**
 
 Have a comprehensive view of info about the route he is taking, including things like weigh stations, police escorts, and mandatory rest stops.
+![](https://cdn.discordapp.com/attachments/880175285000106057/886727320042369034/90.png)

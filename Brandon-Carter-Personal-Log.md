@@ -5,3 +5,7 @@ Met for first team meeting and created wiki page.
 **September 12th, 2021**
 
 Had our team meeting for our personas and user stories. I added the persona for Humphrey Dumphrey.
+
+**September 19th, 2021**
+
+Had a team meeting to look at our next milestone and fix our project description.

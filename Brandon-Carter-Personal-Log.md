@@ -9,3 +9,7 @@ Had our team meeting for our personas and user stories. I added the persona for 
 **September 19th, 2021**
 
 Had a team meeting to look at our next milestone and fix our project description.
+
+**September 26th, 2021**
+
+Had a team meeting to create our design using figma.

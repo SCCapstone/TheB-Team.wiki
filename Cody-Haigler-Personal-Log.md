@@ -4,3 +4,5 @@ Held our first meeting and made the wiki page.
 Worked on personas.
 ### September 19th, 2021:
 Discussed what is due next week and updated the description.
+### September 26th, 2021:
+Worked on the Design deadline(on Figma).

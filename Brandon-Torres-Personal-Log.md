@@ -6,3 +6,5 @@ We had another meeting and created the personas and user stories for our app. I 
 We had a meeting discussing the milestone for next Sunday. We also updated our project description with some more information that we discussed.
 ### Sep 26, 2021
 We had a meeting discussing the design of our app and made a rough draft of what the app might look like on Figma. I made the home page and the log in/sign up page.
+### Oct 3, 2021
+We had a meeting discussing plans for the milestones due next Sunday. We delegated the work among each of us.

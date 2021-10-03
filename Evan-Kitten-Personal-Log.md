@@ -2,3 +2,4 @@
 * September 12th, 2021 - Had meeting with group members, created user stories while others worked on user personas, discussed more features we could add to the project.
 * September 19th, 2021 - Discussed next milestone, and I updated the project description.
 * September 26th, 2021 - Discussed design milestone, I created the calculator and state rules and regulations page. Delegated some of the other pages. 
+* September 3rd, 20201 - Made a plan and designated work for milestones.

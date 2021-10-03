@@ -5,3 +5,5 @@ September 12, 2021: Weekly Team Meeting where we put together user personas for 
 September 19, 2021: Weekly Team Meeting discussing next weeks milestone.
 
 September 26, 2021: Put together designs for the UX/UI of the app as well as more planning of the structure of the app.
+
+October 3, 2021: Made a plan and split up work for research and requirements milestones.

@@ -17,3 +17,7 @@ Had a team meeting to create our design using figma.
 **October 3rd, 2021**
 
 Had a team meeting to discuss the research and requirements deliverables and divvy up the work.
+
+**October 10th, 2021**
+
+We had multiple team meetings to discuss our requirements and research deliverables. For my personal repo I attempted to create an example of using Google to authenticate users in a database using Firebase. However, I failed to get this code working in time and will need to discuss with my group alternatives for our database framework, or how to better use Firebase. Repo : https://github.com/SCCapstone/research-milestone-bcarter98

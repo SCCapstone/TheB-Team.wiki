@@ -7,3 +7,7 @@ September 19, 2021: Weekly Team Meeting discussing next weeks milestone.
 September 26, 2021: Put together designs for the UX/UI of the app as well as more planning of the structure of the app.
 
 October 3, 2021: Made a plan and split up work for research and requirements milestones.
+
+October 10, 2021: Worked on proof of concept. Had a team meeting.
+
+October 17, 2021: Worked on architecture document in team meeting. Designed database structure and listed out common queries.

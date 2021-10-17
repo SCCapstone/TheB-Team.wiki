@@ -10,3 +10,5 @@ We had a meeting discussing the design of our app and made a rough draft of what
 We had a meeting discussing plans for the milestones due next Sunday. We delegated the work among each of us.
 ### Oct 10, 2021
 We had multiple meetings to discuss and work on both the requirements and research milestones. I helped with the requirements list and made my research milestone sample project. https://github.com/SCCapstone/research-milestone-bttorres.git
+### Oct 17, 2021
+We had a meeting discussing and working on the Architecture milestone.

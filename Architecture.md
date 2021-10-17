@@ -63,3 +63,4 @@ We plan on having our webapp be traditional
 
 ![route_list](https://user-images.githubusercontent.com/55719532/136713761-c1b44d8b-5414-4562-b6fb-aaeed192ba74.png)
 ### Database Schema
+Liam Olson is responsible for this

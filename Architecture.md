@@ -46,5 +46,6 @@ We plan on having our webapp be traditional
 ![rules_regulations](https://user-images.githubusercontent.com/55719532/136713635-b9852f94-b366-4e71-a927-d4b19a9dd883.png)
 
 ![gps](https://user-images.githubusercontent.com/55719532/136713876-03298cbe-dce3-4655-aee9-137b0a4d5442.png)
-### Database Schema
+### Database Schema/Common Queries
+The tables below show the different attributes and common queries for Users and Regulations. The primary keys for Users and Regulations are id and state respectively. For users the type will indicate whether or not the user is able to edit the regulations table. The Regulations table will be used by the calculator to find what the state by state cost is for any given route.
 ![tables](https://user-images.githubusercontent.com/76550761/137651936-167a8873-3368-462c-a81b-b7d9d9ff21ff.png)

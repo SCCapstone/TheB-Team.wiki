@@ -35,15 +35,7 @@ We plan on having our webapp be traditional
 
 [www.geofee.com/rulesregulations](https://github.com/SCCapstone/TheB-Team/wiki/Design#rulesregulations-page)
 
-[www.geofee.com/truckdetails](https://github.com/SCCapstone/TheB-Team/wiki/Design#truck-details-route-details-and-gps-page)
-
-[www.geofee.com/routedetails](https://github.com/SCCapstone/TheB-Team/wiki/Design#truck-details-route-details-and-gps-page)
-
 [www.geofee.com/gps](https://github.com/SCCapstone/TheB-Team/wiki/Design#truck-details-route-details-and-gps-page)
-
-[www.geofee.com/trucklist](https://github.com/SCCapstone/TheB-Team/wiki/Design#truck-list-page-and-route-list-page)
-
-[www.geofee.com/routelist](https://github.com/SCCapstone/TheB-Team/wiki/Design#truck-list-page-and-route-list-page)
 ### Views of our app
 ![home](https://user-images.githubusercontent.com/55719532/136713134-237fd2f2-fe2a-4deb-a49c-da7a96e68786.png)
 
@@ -53,14 +45,6 @@ We plan on having our webapp be traditional
 
 ![rules_regulations](https://user-images.githubusercontent.com/55719532/136713635-b9852f94-b366-4e71-a927-d4b19a9dd883.png)
 
-![truck_details](https://user-images.githubusercontent.com/55719532/136713791-5f34bd2e-6181-4804-aa92-71360c1d0d13.png)
-
-![route_details](https://user-images.githubusercontent.com/55719532/136713813-38c3fa3c-8745-4352-8917-b33e435bb525.png)
-
 ![gps](https://user-images.githubusercontent.com/55719532/136713876-03298cbe-dce3-4655-aee9-137b0a4d5442.png)
-
-![truck_list](https://user-images.githubusercontent.com/55719532/136713732-bad3d2a4-0420-4c93-8110-50c1029d8e70.png)
-
-![route_list](https://user-images.githubusercontent.com/55719532/136713761-c1b44d8b-5414-4562-b6fb-aaeed192ba74.png)
 ### Database Schema
 Liam Olson is responsible for this

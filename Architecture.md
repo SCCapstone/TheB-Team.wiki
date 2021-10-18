@@ -47,4 +47,4 @@ We plan on having our webapp be traditional
 
 ![gps](https://user-images.githubusercontent.com/55719532/136713876-03298cbe-dce3-4655-aee9-137b0a4d5442.png)
 ### Database Schema
-Liam Olson is responsible for this
+![tables](https://user-images.githubusercontent.com/76550761/137651936-167a8873-3368-462c-a81b-b7d9d9ff21ff.png)

@@ -10,3 +10,5 @@ Worked on the Design deadline(on Figma) on discord with the rest of the group.
 Split into smaller groups to work on the requirements and research deadlines. Discussed a mid-week meeting to check in on progress.
 ### October 10th, 2021:
 I determined that Google's mapping api would be of no use since it required payment for its use per transaction. We then found another mapping api that was free, OpenRouteService (ORS). After attempting to get ORS to work with vue, I came to the realization that we needed to also use Leaflet after failing to get any type of map/data to show. Leaflet is a interactive map that ORS uses to calculate and display the route/map. Because of this. I was unable to finish/have any repo available at the deadline. Fortunately, I can take this knowledge to the group and we will be able to add a route to our project sometime soon. 
+### October 17th, 2021:
+Worked on the Architecture milestone with the group. 

@@ -5,3 +5,4 @@
 * September 3rd, 20201 - Made a plan and designated work for milestones.
 * October 11, 2021 - Worked on requirements milestone. For my research milestone I worked on getting the firebase database to work, there were a bunch of unusual issues with linking firebase. I resolved the issues after approximately 7 hours of trouble shooting. https://github.com/SCCapstone/research-milestone-ekitten
 * October 17, 2021 - Had a meeting where I worked on architecture milestone with group members.
+*October 24, 2021 - Created a branch to push code to, and merged my database code with Brandon's code.

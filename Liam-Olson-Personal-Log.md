@@ -11,3 +11,5 @@ October 3, 2021: Made a plan and split up work for research and requirements mil
 October 10, 2021: Worked on proof of concept. Had a team meeting.
 
 October 17, 2021: Worked on architecture document in team meeting. Designed database structure and listed out common queries.
+
+October 24, 2021: Helped everyone get github set up on their machines and fixed broken code in repo. Organized how changes are made in the team meeting.

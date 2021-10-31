@@ -2,4 +2,4 @@
 
 * The use of our app will not result in racial, religious, gender, or any type of discrimination. 
 
-* The only type of harm that could be caused was if someone were to change the regulation and rules page of our app. This will be mitigated by only allowing access to users with authority to change such rules. This will not only any user to just change the rules when they haven't actually been changed.
+* A type of harm that could be caused was if someone were to change the regulation and rules page of our app. This will be mitigated by only allowing access to users with authority to change such rules. This will not only any user to just change the rules when they haven't actually been changed. Another potential harm is user's information being stolen. This will be mitigated by the Firebase database manager keeping track of and securing our user's information. 

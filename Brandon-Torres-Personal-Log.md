@@ -14,3 +14,5 @@ We had multiple meetings to discuss and work on both the requirements and resear
 We had a meeting discussing and working on the Architecture milestone.
 ### Oct 24, 2021
 We had a meeting discussing and working on the Source Control milestone.
+### Oct 31, 2021
+We had a meeting discussing and working on the Ethical, Legal, Security milestone.

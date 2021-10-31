@@ -14,3 +14,5 @@ I determined that Google's mapping api would be of no use since it required paym
 Worked on the Architecture milestone with the group. 
 ### October 24th, 2021:
 Had a long meeting with the group to get everyone's repo up and running. Began writing the read me, a-lot of work to be done on that end, but once more aspects of the build are set in stone it will be complete in no time.
+### October 31st, 2021:
+Worked on the legal issues wiki.

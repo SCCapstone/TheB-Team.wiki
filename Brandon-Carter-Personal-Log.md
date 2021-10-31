@@ -29,3 +29,7 @@ Had a team meeting to discuss and write out our architecture page together.
 **October 24th, 2021**
 
 Had a team meeting to merge all of our code together on our github repo. We also went through an resolved merge conflicts and added our README.
+
+**October 31st, 2021**
+
+Had a team meeting to discuss our ethical, legal, and security considerations. I worked on and uploaded the ethical issues wiki page.

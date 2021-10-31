@@ -15,4 +15,4 @@ We had a meeting discussing and working on the Architecture milestone.
 ### Oct 24, 2021
 We had a meeting discussing and working on the Source Control milestone.
 ### Oct 31, 2021
-We had a meeting discussing and working on the Ethical, Legal, Security milestone.
+We had a meeting discussing and working on the Ethical, Legal, Security milestone. Cody Haigler and I worked on the Legal wiki page.

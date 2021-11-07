@@ -33,3 +33,7 @@ Had a team meeting to merge all of our code together on our github repo. We also
 **October 31st, 2021**
 
 Had a team meeting to discuss our ethical, legal, and security considerations. I worked on and uploaded the ethical issues wiki page.
+
+**November 7th, 2021**
+
+Discussed our goals for POC and the new api for our maps functionality.

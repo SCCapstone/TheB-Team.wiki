@@ -7,3 +7,4 @@
 * October 17, 2021 - Had a meeting where I worked on architecture milestone with group members.
 *October 24, 2021 - Created a branch to push code to, and merged my database code with Brandon's code.
 * October 31, 2021 - Held meeting and I completed the security issues page, while other group member worked on the other pages.
+* November 7, 2021 - Held meeting and discussed PoC issues, new possible map api, and deploying to web server

@@ -15,3 +15,5 @@ October 17, 2021: Worked on architecture document in team meeting. Designed data
 October 24, 2021: Helped everyone get github set up on their machines and fixed broken code in repo. Organized how changes are made in the team meeting.
 
 October 31, 2021: Worked on security issues with Evan during weekly team meeting.
+
+November 7, 2021: Weekly team meeting about organization and roles for project

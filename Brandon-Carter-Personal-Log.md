@@ -37,3 +37,7 @@ Had a team meeting to discuss our ethical, legal, and security considerations. I
 **November 7th, 2021**
 
 Discussed our goals for PoC and the new api for our maps functionality.
+
+**November 14th, 2021**
+
+Discussed with Cody about meeting up and working on and finishing the maps functionality.

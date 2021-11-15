@@ -18,3 +18,5 @@ We had a meeting discussing and working on the Source Control milestone.
 We had a meeting discussing and working on the Ethical, Legal, Security milestone. Cody Haigler and I worked on the Legal wiki page.
 ### Nov 07, 2021
 We had a meeting discussing PoC things and using a new maps API.
+### Nov 14, 2021
+We decided not to have a meeting with all the group members.

@@ -20,3 +20,5 @@ Worked on the legal issues wiki with Brandon Torres.
 Discussed what to do about the new mapping API and goals for the coming weeks
 ### November 14th, 2021:
 Planned a Meeting with Brandon Carter to get mapping API up and running
+### November 21st, 2021:
+Met with Brandon Carter earlier in the week and got the location and routing service working. Met with the group on Sunday to discuss progress on other pieces.  

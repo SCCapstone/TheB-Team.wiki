@@ -41,3 +41,7 @@ Discussed our goals for PoC and the new api for our maps functionality.
 **November 14th, 2021**
 
 Discussed with Cody about meeting up and working on and finishing the maps functionality.
+
+**November 21st, 2021**
+
+Discussed what each of us were working on for POC and what we have done so far.

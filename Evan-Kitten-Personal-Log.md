@@ -9,3 +9,4 @@
 * October 31, 2021 - Held meeting and I completed the security issues page, while other group member worked on the other pages.
 * November 7, 2021 - Held meeting and discussed PoC issues, new possible map api, and deploying to web server
 * November 14, 2021 - Nothing 
+* November 21, 2021 - Held meeting where we discussed the implementation of map api and designated other POC issues to other group memebers

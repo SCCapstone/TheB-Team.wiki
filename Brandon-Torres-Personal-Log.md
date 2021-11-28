@@ -22,3 +22,5 @@ We had a meeting discussing PoC things and using a new maps API.
 We decided not to have a meeting with all the group members.
 ### Nov 21, 2021
 We had a meeting discussing exactly what everyone is working on for the PoC.
+### Nov 28, 2021
+We had a meeting discussing our progress on the PoC and when we are going to record the demo.

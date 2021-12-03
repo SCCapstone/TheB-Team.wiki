@@ -45,3 +45,7 @@ Discussed with Cody about meeting up and working on and finishing the maps funct
 **November 21st, 2021**
 
 Discussed what each of us were working on for POC and what we have done so far.
+
+**December 2nd, 2021**
+
+Got together to record the POC demo.

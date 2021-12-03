@@ -24,3 +24,5 @@ Planned a Meeting with Brandon Carter to get mapping API up and running
 Met with Brandon Carter earlier in the week and got the location and routing service working. Met with the group on Sunday to discuss progress on other pieces.  
 ### November 28th, 2021:
 Met with group to discuss when to record video and make sure all aspects are complete
+### December 2nd, 2021: 
+Held Meeting to finish POC and record the demo video. 

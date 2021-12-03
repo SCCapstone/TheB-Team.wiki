@@ -24,3 +24,5 @@ We decided not to have a meeting with all the group members.
 We had a meeting discussing exactly what everyone is working on for the PoC.
 ### Nov 28, 2021
 We had a meeting discussing our progress on the PoC and when we are going to record the demo.
+### Dec 02, 2021
+We had a meeting finalizing code and doing the Proof of Concept Milestone and PoC Demo.

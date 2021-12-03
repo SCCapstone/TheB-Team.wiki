@@ -16,4 +16,6 @@ October 24, 2021: Helped everyone get github set up on their machines and fixed 
 
 October 31, 2021: Worked on security issues with Evan during weekly team meeting.
 
-November 7, 2021: Weekly team meeting about organization and roles for project
+November 7, 2021: Weekly team meeting about organization and roles for project.
+
+December 2, 2021: Meeting to record and turn in PoC and PoC Demo.

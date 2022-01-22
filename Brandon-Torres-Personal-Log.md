@@ -26,3 +26,15 @@ We had a meeting discussing exactly what everyone is working on for the PoC.
 We had a meeting discussing our progress on the PoC and when we are going to record the demo.
 ### Dec 02, 2021
 We had a meeting finalizing code and doing the Proof of Concept Milestone and PoC Demo.
+### Dec 12, 2021
+We did nothing.
+### Dec 19, 2021
+We did nothing.
+### Dec 26, 2021
+We did nothing.
+### Jan 2, 2022
+We did nothing.
+### Jan 9, 2022
+We did nothing.
+### Jan 16, 2022
+We did nothing.

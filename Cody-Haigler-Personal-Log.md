@@ -26,15 +26,17 @@ Met with Brandon Carter earlier in the week and got the location and routing ser
 Met with group to discuss when to record video and make sure all aspects are complete
 ### December 2nd, 2021: 
 Held Meeting to finish POC and record the demo video. 
-### December 12, 2021
+### December 12th, 2021
 We did nothing.
-### December 19, 2021
+### December 19th, 2021
 We did nothing.
-### December 26, 2021
+### December 26th, 2021
 We did nothing.
-### January 2, 2022
+### January 2nd, 2022
 We did nothing.
-### January 9, 2022
+### January 9th, 2022
 We did nothing.
-### January 16, 2022
+### January 16th, 2022
 We did nothing.
+### January 23rd, 2022
+Met and split into teams to do testing, Me and Brandon Torres will be doing behavioral testing.

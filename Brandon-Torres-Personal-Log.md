@@ -38,3 +38,5 @@ We did nothing.
 We did nothing.
 ### Jan 16, 2022
 We did nothing.
+### Jan 23, 2022
+We had a meeting discussing how we will approach the Testing Milestone.

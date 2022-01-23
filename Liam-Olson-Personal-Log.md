@@ -19,3 +19,17 @@ October 31, 2021: Worked on security issues with Evan during weekly team meeting
 November 7, 2021: Weekly team meeting about organization and roles for project.
 
 December 2, 2021: Meeting to record and turn in PoC and PoC Demo.
+
+December 9, 2021: Winter Break
+
+December 16, 2021: Winter Break
+
+December 25, 2021: Christmas!
+
+January 1, 2021: New Years Day
+
+January 8, 2021: Winter Break
+
+January 15, 2021: We did nothing
+
+January 23, 2021: Team meeting

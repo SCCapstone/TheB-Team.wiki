@@ -22,14 +22,16 @@ December 2, 2021: Meeting to record and turn in PoC and PoC Demo.
 
 December 9, 2021: Winter Break
 
-December 16, 2021: Winter Break
+December 12, 2021: Winter Break
 
-December 25, 2021: Christmas!
+December 19, 2021: Winter Break
 
-January 1, 2021: New Years Day
+December 26, 2021: Winter Break
 
-January 8, 2021: Winter Break
+January 2, 2021: New Years Day
 
-January 15, 2021: We did nothing
+January 9, 2021: Winter Break
 
-January 23, 2021: Team meeting
+January 16, 2021: We did nothing
+
+January 23, 2021: Team meeting. Decided on subgroups for unit vs behavioral tests.

@@ -75,3 +75,5 @@ On break
 Did not meet
 
 **Jan 23rd, 2022**
+
+Had a team meeting to discuss testing and discussing who was going to to work on which tests for the deadline.

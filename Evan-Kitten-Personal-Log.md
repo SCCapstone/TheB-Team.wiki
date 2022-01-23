@@ -12,3 +12,5 @@
 * November 21, 2021 - Held meeting where we discussed the implementation of map api and designated other POC issues to other group members
 * November 28, 2021 - Held meeting and checked up on everyone's progress
 * December 2, 2021 - Held meeting for POC Demo
+* January 16, 2022 - Nothing
+* January 23, 2022 - Discussed and distributed work for next milestone

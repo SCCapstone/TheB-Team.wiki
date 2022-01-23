@@ -49,3 +49,29 @@ Discussed what each of us were working on for POC and what we have done so far.
 **December 2nd, 2021**
 
 Got together to record the POC demo.
+
+**December 12th, 2021**
+
+On break
+
+**December 19th, 2021**
+
+On break
+
+**December 26th, 2021**
+
+On break
+
+**Jan 2nd, 2022**
+
+On break
+
+**Jan 9th, 2022**
+
+On break
+
+**Jan 16th, 2022**
+
+Did not meet
+
+**Jan 23rd, 2022**

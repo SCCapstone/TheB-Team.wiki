@@ -77,3 +77,7 @@ Did not meet
 **Jan 23rd, 2022**
 
 Had a team meeting to discuss testing and discussing who was going to to work on which tests for the deadline.
+
+**Jan 30th, 2022**
+
+Met to discuss how our test are going, helped finish the unit test.

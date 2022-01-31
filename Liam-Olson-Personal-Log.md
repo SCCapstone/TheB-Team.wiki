@@ -28,10 +28,12 @@ December 19, 2021: Winter Break
 
 December 26, 2021: Winter Break
 
-January 2, 2021: New Years Day
+January 2, 2022: New Years Day
 
-January 9, 2021: Winter Break
+January 9, 2022: Winter Break
 
-January 16, 2021: We did nothing
+January 16, 2022: We did nothing
 
-January 23, 2021: Team meeting. Decided on subgroups for unit vs behavioral tests.
+January 23, 2022: Team meeting. Decided on subgroups for unit vs behavioral tests.
+
+January 30, 2022: Team meeting where we got our behavioral and unit tests done. I wrote a function that sorts the elements gotten from firebase so that it could be unit tested.

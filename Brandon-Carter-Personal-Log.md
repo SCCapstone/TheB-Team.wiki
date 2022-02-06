@@ -81,3 +81,7 @@ Had a team meeting to discuss testing and discussing who was going to to work on
 **Jan 30th, 2022**
 
 Met to discuss how our test are going, helped finish the unit test.
+
+**Feb 6th, 2022**
+
+Had a team meeting to discuss what each of us needs to be working on up to the beta release.

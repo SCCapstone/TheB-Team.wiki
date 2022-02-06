@@ -40,3 +40,7 @@ We did nothing.
 We did nothing.
 ### January 23rd, 2022
 Met and split into teams to do testing, Me and Brandon Torres will be doing behavioral testing.
+### January 30th, 2022
+Worked with Brandon Torres on the behavior test and met with the group to work on the readme
+### February 6th, 2022
+Discussed the need for a new mapping API for state by state millage breakdown,   

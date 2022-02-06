@@ -42,3 +42,5 @@ We did nothing.
 We had a meeting discussing how we will approach the Testing Milestone.
 ### Jan 30, 2022
 Cody Haigler focused on the behavioral test and the read.me editing that is required for the Testing Milestone. The group had a meeting to discuss progress for the milestone.
+### Feb 6, 2022
+Some members had a short meeting discussing issues.

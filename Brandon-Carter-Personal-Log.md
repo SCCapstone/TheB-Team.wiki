@@ -85,3 +85,7 @@ Met to discuss how our test are going, helped finish the unit test.
 **Feb 6th, 2022**
 
 Had a team meeting to discuss what each of us needs to be working on up to the beta release.
+
+**Feb 13th, 2022**
+
+Began looking for and testing new map API's to better fit what we need the map and routes to do.

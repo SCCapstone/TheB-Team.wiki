@@ -11,7 +11,7 @@ Split into smaller groups to work on the requirements and research deadlines. Di
 ### October 10th, 2021:
 I determined that Google's mapping api would be of no use since it required payment for its use per transaction. We then found another mapping api that was free, OpenRouteService (ORS). After attempting to get ORS to work with vue, I came to the realization that we needed to also use Leaflet after failing to get any type of map/data to show. Leaflet is a interactive map that ORS uses to calculate and display the route/map. Because of this. I was unable to finish/have any repo available at the deadline. Fortunately, I can take this knowledge to the group and we will be able to add a route to our project sometime soon. 
 ### October 17th, 2021:
-Worked on the Architecture milestone with the group. 
+Worked on the Architecture milestone with the group.
 ### October 24th, 2021:
 Had a long meeting with the group to get everyone's repo up and running. Began writing the read me, a-lot of work to be done on that end, but once more aspects of the build are set in stone it will be complete in no time.
 ### October 31st, 2021:
@@ -44,3 +44,7 @@ Met and split into teams to do testing, Me and Brandon Torres will be doing beha
 Worked with Brandon Torres on the behavior test and met with the group to work on the readme.
 ### February 6th, 2022
 Discussed the need for a new mapping API for state by state millage breakdown and the upcoming beta release.
+### February 13th, 2022
+meeting to check in on progress.
+### February 20th, 2022
+Meeting to add issues to github and I planned a meeting with Brandon Carter to fix the new mapping API before beta.

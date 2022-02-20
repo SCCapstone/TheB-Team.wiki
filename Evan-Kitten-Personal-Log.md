@@ -16,3 +16,5 @@
 * January 23, 2022 - Discussed and distributed work for next milestone
 * January 30, 2022 - Worked on unit testing and behavior testing.
 * February 6, 2022 - Discussed work distribution for beta testing.
+* February 13, 2022 - Nothing
+* February 20, 2020 - Discussed things that need to be done for beta

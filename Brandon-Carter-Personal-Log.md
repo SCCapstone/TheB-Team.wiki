@@ -89,3 +89,7 @@ Had a team meeting to discuss what each of us needs to be working on up to the b
 **Feb 13th, 2022**
 
 Began looking for and testing new map API's to better fit what we need the map and routes to do.
+
+**Feb 20th, 2022**
+
+Had a team meeting to update beta issues and make sure we are on track for the beta release. I began implementing the new Here routing api to collect data for state by state mileage for the calculator portion of the app.

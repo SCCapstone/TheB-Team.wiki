@@ -48,3 +48,5 @@ Some members had a short meeting discussing issues.
 We decided not to have a meeting.
 ### Feb 20, 2022
 We had a meeting discussing what will be done and who will be doing certain things for the Beta Release Milestone.
+### Feb 27, 2022
+We had a meeting discussing and finalizing things for the Beta Release Milestone.

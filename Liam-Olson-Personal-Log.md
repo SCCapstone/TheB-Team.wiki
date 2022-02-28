@@ -37,3 +37,11 @@ January 16, 2022: We did nothing
 January 23, 2022: Team meeting. Decided on subgroups for unit vs behavioral tests.
 
 January 30, 2022: Team meeting where we got our behavioral and unit tests done. I wrote a function that sorts the elements gotten from firebase so that it could be unit tested.
+
+February 6, 2022:
+
+February 13, 2022: 
+
+February 20, 2022:
+
+February 27, 2022: Final Beta Meeting to coordinate publishing.

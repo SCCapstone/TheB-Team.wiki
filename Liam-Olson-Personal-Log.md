@@ -38,10 +38,10 @@ January 23, 2022: Team meeting. Decided on subgroups for unit vs behavioral test
 
 January 30, 2022: Team meeting where we got our behavioral and unit tests done. I wrote a function that sorts the elements gotten from firebase so that it could be unit tested.
 
-February 6, 2022:
+February 6, 2022: Short meeting to assign tasks for beta release milestone.
 
-February 13, 2022: 
+February 13, 2022: We did not have a meeting
 
-February 20, 2022:
+February 20, 2022: Team meeting to discuss plans for final week before beta release is due.
 
 February 27, 2022: Final Beta Meeting to coordinate publishing.

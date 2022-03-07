@@ -95,7 +95,9 @@ Began looking for and testing new map API's to better fit what we need the map a
 Had a team meeting to update beta issues and make sure we are on track for the beta release. I began implementing the new Here routing api to collect data for state by state mileage for the calculator portion of the app.
 
 **Feb 27th, 2022**
+
 Worked on getting the Here api's called and adding user input for the coordinates. These coordinates then generate a map and a route. We also had a team meeting to finalize everything for the beta release.
 
 **March 6th, 2022**
+
 Began looking to implement the Here foward geolocation api so users only have to enter an address.

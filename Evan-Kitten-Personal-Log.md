@@ -17,4 +17,6 @@
 * January 30, 2022 - Worked on unit testing and behavior testing.
 * February 6, 2022 - Discussed work distribution for beta testing.
 * February 13, 2022 - Nothing
-* February 20, 2020 - Discussed things that need to be done for beta
+* February 20, 2022 - Discussed things that need to be done for beta
+* February 27th, 2022 - Worked on beta, calculator portion
+* February 3rd, 2022 - Started discussing how to implement things going forward

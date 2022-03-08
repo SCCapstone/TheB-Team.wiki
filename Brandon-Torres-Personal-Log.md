@@ -50,3 +50,5 @@ We decided not to have a meeting.
 We had a meeting discussing what will be done and who will be doing certain things for the Beta Release Milestone.
 ### Feb 27, 2022
 We had a meeting discussing and finalizing things for the Beta Release Milestone.
+### Mar 6, 2022
+We did nothing.

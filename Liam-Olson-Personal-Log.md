@@ -45,3 +45,7 @@ February 13, 2022: We did not have a meeting
 February 20, 2022: Team meeting to discuss plans for final week before beta release is due.
 
 February 27, 2022: Final Beta Meeting to coordinate publishing.
+
+March 6, 2022: Spring Break
+
+March 14, 2022: Team meeting to map out issues for next milestone.

@@ -20,3 +20,4 @@
 * February 20, 2022 - Discussed things that need to be done for beta
 * February 27th, 2022 - Worked on beta, calculator portion
 * February 3rd, 2022 - Started discussing how to implement things going forward
+* February 14th, 2022 - Discussed further issues

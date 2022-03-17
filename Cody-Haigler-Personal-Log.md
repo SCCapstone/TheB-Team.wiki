@@ -48,3 +48,9 @@ Discussed the need for a new mapping API for state by state millage breakdown an
 meeting to check in on progress.
 ### February 20th, 2022
 Meeting to add issues to github and I planned a meeting with Brandon Carter to fix the new mapping API before beta.
+### February 27th, 2022
+Finished the beta
+### March 6th, 2022
+Didnt do much
+### March 13th, 2022
+Started on the issues for the release, couldn't meet with group on Monday due to a family emergency  

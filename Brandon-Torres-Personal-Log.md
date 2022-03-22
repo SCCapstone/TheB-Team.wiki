@@ -52,3 +52,7 @@ We had a meeting discussing what will be done and who will be doing certain thin
 We had a meeting discussing and finalizing things for the Beta Release Milestone.
 ### Mar 6, 2022
 We did nothing.
+### Mar 13, 2022
+We did nothing.
+### Mar 20, 2022
+New issues were added for the RC1 Milestone.

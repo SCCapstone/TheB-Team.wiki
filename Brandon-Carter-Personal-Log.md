@@ -105,3 +105,7 @@ Began looking to implement the Here foward geolocation api so users only have to
 **March 13th, 2022**
 
 Implemented the geolocation api so that users can enter addresses for the GPS page, and added the ability to generate directions. Began finalizing issues for the RC1 release.
+
+**March 20th, 2022**
+
+Began cleaning up the UI for the gps page to complete the gps page for the RC1 release.

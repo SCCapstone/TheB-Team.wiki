@@ -54,3 +54,5 @@ Finished the beta
 Didnt do much
 ### March 13th, 2022
 Started on the issues for the release, couldn't meet with group on Monday due to a family emergency  
+### March 27th, 2022
+Had a meeting to discuss where everyone is on progress and now I am working with Evan on the login/sign up. assigned issues

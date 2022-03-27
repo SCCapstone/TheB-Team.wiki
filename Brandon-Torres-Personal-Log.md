@@ -56,3 +56,5 @@ We did nothing.
 We did nothing.
 ### Mar 20, 2022
 New issues were added for the RC1 Milestone.
+### Mar 27, 2022
+We had a meeting discussing and assigning issues for the RC1 Milestone.

@@ -109,3 +109,7 @@ Implemented the geolocation api so that users can enter addresses for the GPS pa
 **March 20th, 2022**
 
 Began cleaning up the UI for the gps page to complete the gps page for the RC1 release.
+
+**March 27th, 2022**
+
+Had a team meeting to finalize issues for the RC1 release.

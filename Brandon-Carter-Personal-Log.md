@@ -113,3 +113,7 @@ Began cleaning up the UI for the gps page to complete the gps page for the RC1 r
 **March 27th, 2022**
 
 Had a team meeting to finalize issues for the RC1 release.
+
+**May 3rd, 2022**
+
+Team got together to wrap up all the remaining issues for the RC1 milestone.

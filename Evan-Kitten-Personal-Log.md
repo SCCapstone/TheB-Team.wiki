@@ -23,3 +23,4 @@
 * February 14th, 2022 - Discussed further issues
 * February 20th, 2022 - Nothing
 * February 27th, 2022 - Discussed upcoming issues and distributed work
+* April 3rd, 2022 - Finished RC1 Release 

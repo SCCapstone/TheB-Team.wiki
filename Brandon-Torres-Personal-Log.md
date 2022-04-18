@@ -16,7 +16,7 @@ We had a meeting discussing and working on the Architecture milestone.
 We had a meeting discussing and working on the Source Control milestone.
 ### Oct 31, 2021
 We had a meeting discussing and working on the Ethical, Legal, Security milestone. Cody Haigler and I worked on the Legal wiki page.
-### Nov 07, 2021
+### Nov 7, 2021
 We had a meeting discussing PoC things and using a new maps API.
 ### Nov 14, 2021
 We decided not to have a meeting with all the group members.
@@ -24,7 +24,7 @@ We decided not to have a meeting with all the group members.
 We had a meeting discussing exactly what everyone is working on for the PoC.
 ### Nov 28, 2021
 We had a meeting discussing our progress on the PoC and when we are going to record the demo.
-### Dec 02, 2021
+### Dec 2, 2021
 We had a meeting finalizing code and doing the Proof of Concept Milestone and PoC Demo.
 ### Dec 12, 2021
 We did nothing.
@@ -58,7 +58,7 @@ We did nothing.
 New issues were added for the RC1 Milestone.
 ### Mar 27, 2022
 We had a meeting discussing and assigning issues for the RC1 Milestone.
-### Apr 03, 2022
+### Apr 3, 2022
 We had a meeting to finalize things for the RC1 Milestone.
 ### Apr 10, 2022
 We did nothing.

@@ -62,3 +62,5 @@ We had a meeting discussing and assigning issues for the RC1 Milestone.
 We had a meeting to finalize things for the RC1 Milestone.
 ### Apr 10, 2022
 We did nothing.
+### Apr 17, 2022
+We worked on the Quality Assurance Milestone.

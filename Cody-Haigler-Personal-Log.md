@@ -56,3 +56,7 @@ Didnt do much
 Started on the issues for the release, couldn't meet with group on Monday due to a family emergency  
 ### March 27th, 2022
 Had a meeting to discuss where everyone is on progress and now I am working with Evan on the login/sign up. assigned issues
+### April 10th, 2022
+Prepped for the QA milestone and met with the group
+### April 17th, 2022
+Finished QA and planned a meeting for Wednesday to check in and Plan to do video on Saturday

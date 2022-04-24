@@ -53,3 +53,9 @@ March 14, 2022: Team meeting to map out issues for next milestone.
 March 20, 2022: No Team meeting.
 
 March 27, 2022: Assigned issues and discussed plans for the week.
+
+April 3, 2022:
+
+April 10, 2022:
+
+April 17, 2022:

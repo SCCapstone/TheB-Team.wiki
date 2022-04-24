@@ -54,8 +54,8 @@ March 20, 2022: No Team meeting.
 
 March 27, 2022: Assigned issues and discussed plans for the week.
 
-April 3, 2022:
+April 3, 2022: Met with team and finished completing issues for RC1 release
 
-April 10, 2022:
+April 10, 2022: No team meeting.
 
-April 17, 2022:
+April 17, 2022: Discussed issues to assign to team we reviewed. Started planning for the issues given to us.

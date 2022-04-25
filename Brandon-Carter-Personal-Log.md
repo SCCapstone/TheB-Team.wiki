@@ -121,3 +121,7 @@ Team got together to wrap up all the remaining issues for the RC1 milestone.
 **April 17th, 2022**
 
 Finished up adding issues for TODOTeamName, and began looking over the issues posted for our group.
+
+**April 24th, 2022**
+
+Wrote the final unit tests for part 2 of the testing milestone, and made final touches for the 1.0 release and demo.

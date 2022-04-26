@@ -24,3 +24,5 @@
 * February 20th, 2022 - Nothing
 * February 27th, 2022 - Discussed upcoming issues and distributed work
 * April 3rd, 2022 - Finished RC1 Release 
+* April 10th, 2022 - No meeting
+* April 17th, 2022 - Meeting for planning final portions of project

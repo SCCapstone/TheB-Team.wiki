@@ -64,3 +64,5 @@ We had a meeting to finalize things for the RC1 Milestone.
 We did nothing.
 ### Apr 17, 2022
 We worked on the Quality Assurance Milestone.
+### Apr 25, 2022
+Cody Haigler and I finished creating more of the behavioral tests. The group had a meeting to finalize things and shoot the final demo video.
